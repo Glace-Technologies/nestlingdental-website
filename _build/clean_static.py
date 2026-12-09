@@ -81,6 +81,18 @@ def localize(url: str) -> str | None:
     return rel
 
 
+_DESCRIPTIONS = json.loads((ROOT / "_build" / "descriptions.json").read_text())
+_EXPORT_PAGES = ROOT / "export" / "pages"
+
+
+def _exported_description(slug: str) -> str | None:
+    f = _EXPORT_PAGES / f"{slug}.json"
+    if not f.exists():
+        return None
+    d = (json.loads(f.read_text()).get("description") or "").strip()
+    return d if 110 <= len(d) <= 165 else None
+
+
 def title_desc_for(route: str, soup: BeautifulSoup) -> tuple[str, str]:
     h1 = soup.find(["h1", "h2"])
     head = (h1.get_text(" ", strip=True) if h1 else "").strip()
@@ -91,12 +103,22 @@ def title_desc_for(route: str, soup: BeautifulSoup) -> tuple[str, str]:
             "Pediatric-led family dental clinic in AECS Layout, Marathahalli, Bengaluru. "
             "Kids' dentistry, braces and aligners, root canal, implants. Open 7 days."
         )
+    page_title = head or route.split("__")[-1].replace("-", " ").title()
+    title = f"{page_title} | {base}, {area.split(',')[0]}"
+    slug = route.split("__")[-1]
+    # Hand-written first, then DentoStack's own when it was already good,
+    # then the auto-cut as last resort.
+    manual = _DESCRIPTIONS.get(route) or _DESCRIPTIONS.get(slug)
+    if manual:
+        return title, manual
+    exported = _exported_description(slug) if route.startswith("page__") else None
+    if exported:
+        return title, exported
     text = soup.get_text(" ", strip=True)
     desc = re.sub(r"\s+", " ", text)[:300]
     cut = desc[:157]
     cut = cut[: cut.rfind(" ")] + "…" if len(desc) > 157 else desc
-    page_title = head or route.split("__")[-1].replace("-", " ").title()
-    return f"{page_title} | {base}, {area.split(',')[0]}", cut
+    return title, cut
 
 
 def clean(route: str) -> None:
