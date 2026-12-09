@@ -2,12 +2,25 @@
  "status": "OK",
  "posts": [
   {
+   "title": "What happens when the Dental Cleaning is not done frequently",
+   "url": "/blog/what-happens-when-the-dental-cleaning-is-not-done-frequently",
+   "cover": "/dashboard/resource/clinic/logo",
+   "excerpt": "",
+   "published_date": "2026-12-09T21:08:41",
+   "reading_time": "1",
+   "author": {
+    "name": "",
+    "avatar": "/dashboard/resource/dentist/1/avatar"
+   },
+   "tags": []
+  },
+  {
    "title": "10 Signs You Should Visit a Dentist Immediately: Don't Ignore These Dental Warning Signs",
    "url": "/blog/10-signs-you-should-visit-a-dentist-immediately-dont-ignore-these-dental-warning-signs",
    "cover": "/i/ds_pages/ctvfptxwbwhfkche.webp",
    "excerpt": "A toothache that keeps coming back, gums that bleed while brushing, or sudden sensitivity when drinking something cold – these may seem like minor dental problems, but sometimes they are your body's...",
    "published_date": "2026-12-05T10:00:00",
-   "reading_time": 11,
+   "reading_time": "11",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
     "avatar": "/dashboard/resource/dentist/1/avatar"
@@ -59,9 +72,9 @@
    "title": "Swollen & Bleeding Gums? Causes of Gum Infection & How to Treat It Fast",
    "url": "/blog/swollen-bleeding-gums-causes-of-gum-infection-how-to-treat-it-fast",
    "cover": "/dashboard/resource/clinic/logo",
-   "excerpt": "By Dr. Punyatoya Sahoo, BDS, MDS | Nestling Dental Clinic, AECS Layout, BangaloreMany people brush off bleeding gums as a minor inconvenience or assume it means they are brushing too hard. In...",
+   "excerpt": "Many people brush off bleeding gums as a minor inconvenience or assume it means they are brushing too hard. In...",
    "published_date": "2026-11-28T09:51:00",
-   "reading_time": 9,
+   "reading_time": "9",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
     "avatar": "/dashboard/resource/dentist/1/avatar"
@@ -72,9 +85,9 @@
    "title": "Cavities in Kids: How to Prevent Tooth Decay & Protect Your Child's Smile",
    "url": "/blog/cavities-in-kids-how-to-prevent-tooth-decay-protect-your-childs-smile",
    "cover": "/dashboard/resource/clinic/logo",
-   "excerpt": "By Dr. Punyatoya Sahoo, BDS, MDS | Nestling Dental Clinic, AECS Layout, BangaloreAsk any paediatric dentist what they see most often in children, and the answer is almost always the same: cavities....",
+   "excerpt": "Ask any paediatric dentist what they see most often in children, and the answer is almost always the same: cavities....",
    "published_date": "2026-11-09T09:50:00",
-   "reading_time": 8,
+   "reading_time": "8",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
     "avatar": "/dashboard/resource/dentist/1/avatar"
@@ -94,9 +107,9 @@
    "title": "Sensitive Teeth? Here's When You Should See a Dentist in AECS Layout, Bangalore",
    "url": "/blog/sensitive-teeth-heres-when-you-should-see-a-dentist-in-aecs-layout-bangalore",
    "cover": "/dashboard/resource/clinic/logo",
-   "excerpt": "By Dr. Punyatoya Sahoo, BDS, MDS — Nestling Dental Clinic, AECS LayoutYou're halfway through a long workday at your desk in Brookefield or Kundalahalli. You take a sip of cold water, and suddenly —...",
+   "excerpt": "You're halfway through a long workday at your desk in Brookefield or Kundalahalli. You take a sip of cold water, and suddenly —...",
    "published_date": "2026-10-28T09:46:00",
-   "reading_time": 8,
+   "reading_time": "8",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
     "avatar": "/dashboard/resource/dentist/1/avatar"
@@ -107,9 +120,9 @@
    "title": "Everything About Tooth Removal: Procedure, Recovery & Aftercare Tips",
    "url": "/blog/everything-about-tooth-removal-procedure-recovery-aftercare-tips",
    "cover": "/dashboard/resource/clinic/logo",
-   "excerpt": "By Dr. Punyatoya Sahoo, BDS, MDS | Nestling Dental Clinic, AECS Layout, BangaloreThe thought of having a tooth removed makes most people anxious. There is often an assumption that it will be painful,...",
+   "excerpt": "The thought of having a tooth removed makes most people anxious. There is often an assumption that it will be painful,...",
    "published_date": "2026-10-07T09:44:00",
-   "reading_time": 8,
+   "reading_time": "8",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
     "avatar": "/dashboard/resource/dentist/1/avatar"
@@ -120,9 +133,9 @@
    "title": "Bad Breath (Halitosis): Causes, Treatments & Daily Tips for Fresh Breath",
    "url": "/blog/bad-breath-halitosis-causes-treatments-daily-tips-for-fresh-breath",
    "cover": "/dashboard/resource/clinic/logo",
-   "excerpt": "By Dr. Punyatoya Sahoo, BDS, MDS | Nestling Dental Clinic, AECS Layout, BangaloreBad breath is one of the most common dental complaints and one of the most under-discussed. Most people are not aware...",
+   "excerpt": "Bad breath is one of the most common dental complaints and one of the most under-discussed. Most people are not aware...",
    "published_date": "2026-09-28T12:44:00",
-   "reading_time": 8,
+   "reading_time": "8",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
     "avatar": "/dashboard/resource/dentist/1/avatar"
@@ -133,9 +146,9 @@
    "title": "Severe Wisdom Tooth Pain? Signs You Need Extraction & Effective Treatment Options",
    "url": "/blog/severe-wisdom-tooth-pain-signs-you-need-extraction-effective-treatment-options",
    "cover": "/dashboard/resource/clinic/logo",
-   "excerpt": "By Dr. Punyatoya Sahoo, BDS, MDS | Nestling Dental Clinic, AECS Layout, BangaloreThat deep, throbbing ache at the back of your jaw that appears without warning — if you have experienced it, you...",
+   "excerpt": "That deep, throbbing ache at the back of your jaw that appears without warning — if you have experienced it, you...",
    "published_date": "2026-09-02T12:40:00",
-   "reading_time": 7,
+   "reading_time": "7",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
     "avatar": "/dashboard/resource/dentist/1/avatar"
@@ -146,9 +159,9 @@
    "title": "Why Does My Molar Hurt? Hidden Causes, Treatment & Prevention Guide",
    "url": "/blog/why-does-my-molar-hurt-hidden-causes-treatment-prevention-guide",
    "cover": "/dashboard/resource/clinic/logo",
-   "excerpt": "By Dr. Punyatoya Sahoo, BDS, MDS | Nestling Dental Clinic, AECS Layout, BangaloreMolar pain has a way of making everything harder — eating, sleeping, concentrating at work. What makes it particularly...",
+   "excerpt": "Molar pain has a way of making everything harder — eating, sleeping, concentrating at work. What makes it particularly...",
    "published_date": "2026-08-18T12:46:00",
-   "reading_time": 8,
+   "reading_time": "8",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
     "avatar": "/dashboard/resource/dentist/1/avatar"
@@ -156,12 +169,12 @@
    "tags": []
   },
   {
-   "title": " Oral Health & Overall Health: The Connection Most People in Bangalore Are Missing  **By Dr. Punyatoya Sahoo, BDS, MDS | Nestling Dental Clinic, AECS Layout, Bangalore",
+   "title": "Oral Health & Overall Health: The Connection Most People in Bangalore Are Missing",
    "url": "/blog/oral-health-overall-health-the-connection-most-people-in-bangalore-are-missing-by-dr-punyatoya-sahoo-bds-mds-nestling-dental-clinic-aecs-layout-bangalore",
    "cover": "/dashboard/resource/clinic/logo",
    "excerpt": "When most people think about staying healthy, they think about eating right, hitting the gym, or getting enough sleep. Dental health? That usually comes last, or not at all.But here's something that...",
    "published_date": "2026-08-12T11:19:00",
-   "reading_time": 6,
+   "reading_time": "6",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
     "avatar": "/dashboard/resource/dentist/1/avatar"
@@ -172,9 +185,9 @@
    "title": "Teeth Whitening in AECS Layout, Bangalore: Everything You Need to Know Before Your First Appointment",
    "url": "/blog/teeth-whitening-in-aecs-layout-bangalore-everything-you-need-to-know-before-your-first-appointment",
    "cover": "/dashboard/resource/clinic/logo",
-   "excerpt": "Teeth Whitening in AECS Layout, Bangalore: Everything You Need to Know Before Your First AppointmentBy Dr. Punyatoya Sahoo, BDS, MDS | Nestling Dental Clinic, AECS Layout, BangaloreEver looked at a...",
+   "excerpt": "Ever looked at a...",
    "published_date": "2026-07-31T20:51:00",
-   "reading_time": 7,
+   "reading_time": "7",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
     "avatar": "/dashboard/resource/dentist/1/avatar"
@@ -183,85 +196,97 @@
   }
  ],
  "current_page": 1,
- "total_page": 2,
+ "total_page": 1,
  "tag": null,
  "featured": [
   {
-   "cover": "/i/ds_pages/ctvfptxwbwhfkche.webp",
    "title": "10 Signs You Should Visit a Dentist Immediately: Don't Ignore These Dental Warning Signs",
-   "url": "/blog/10-signs-you-should-visit-a-dentist-immediately-dont-ignore-these-dental-warning-signs"
+   "url": "/blog/10-signs-you-should-visit-a-dentist-immediately-dont-ignore-these-dental-warning-signs",
+   "cover": "/i/ds_pages/ctvfptxwbwhfkche.webp",
+   "excerpt": "A toothache that keeps coming back, gums that bleed while brushing, or sudden sensitivity when drinking something cold – these may seem like minor dental problems, but sometimes they are your body's...",
+   "published_date": "2026-12-05T10:00:00",
+   "reading_time": "11",
+   "author": {
+    "name": "Dr. Punyatoya Sahoo",
+    "avatar": "/dashboard/resource/dentist/1/avatar"
+   },
+   "tags": [
+    {
+     "name": "Dental Care",
+     "slug": "dental-care"
+    },
+    {
+     "name": "Dental Emergency",
+     "slug": "dental-emergency"
+    },
+    {
+     "name": "Dental Warning Signs",
+     "slug": "dental-warning-signs"
+    },
+    {
+     "name": "Dentist Immediately",
+     "slug": "dentist-immediately"
+    },
+    {
+     "name": "Gum Problems",
+     "slug": "gum-problems"
+    },
+    {
+     "name": "Healthy Teeth",
+     "slug": "healthy-teeth"
+    },
+    {
+     "name": "Oral Health",
+     "slug": "oral-health"
+    },
+    {
+     "name": "Pediatric Dentistry",
+     "slug": "pediatric-dentistry"
+    },
+    {
+     "name": "Tooth Tales",
+     "slug": "tooth-tales"
+    },
+    {
+     "name": "Toothache",
+     "slug": "toothache"
+    }
+   ]
   },
   {
-   "cover": "/dashboard/resource/clinic/logo",
    "title": "Swollen & Bleeding Gums? Causes of Gum Infection & How to Treat It Fast",
-   "url": "/blog/swollen-bleeding-gums-causes-of-gum-infection-how-to-treat-it-fast"
-  },
-  {
+   "url": "/blog/swollen-bleeding-gums-causes-of-gum-infection-how-to-treat-it-fast",
    "cover": "/dashboard/resource/clinic/logo",
+   "excerpt": "Many people brush off bleeding gums as a minor inconvenience or assume it means they are brushing too hard. In...",
+   "published_date": "2026-11-28T09:51:00",
+   "reading_time": "9",
+   "author": {
+    "name": "Dr. Punyatoya Sahoo",
+    "avatar": "/dashboard/resource/dentist/1/avatar"
+   },
+   "tags": []
+  },
+  {
    "title": "Cavities in Kids: How to Prevent Tooth Decay & Protect Your Child's Smile",
-   "url": "/blog/cavities-in-kids-how-to-prevent-tooth-decay-protect-your-childs-smile"
-  }
- ],
- "tags": [
-  {
-   "name": "Dental Care",
-   "slug": "dental-care",
-   "count": 2
-  },
-  {
-   "name": "baby teeth care",
-   "slug": "baby-teeth-care",
-   "count": 1
-  },
-  {
-   "name": "child dentist Bangalore",
-   "slug": "child-dentist-bangalore",
-   "count": 1
-  },
-  {
-   "name": "Dental Emergency",
-   "slug": "dental-emergency",
-   "count": 1
-  },
-  {
-   "name": "Dental Warning Signs",
-   "slug": "dental-warning-signs",
-   "count": 1
-  },
-  {
-   "name": "Dentist Immediately",
-   "slug": "dentist-immediately",
-   "count": 1
-  },
-  {
-   "name": "Gum Problems",
-   "slug": "gum-problems",
-   "count": 1
-  },
-  {
-   "name": "Healthy Teeth",
-   "slug": "healthy-teeth",
-   "count": 1
-  },
-  {
-   "name": "Oral Health",
-   "slug": "oral-health",
-   "count": 1
-  },
-  {
-   "name": "Pediatric Dentistry",
-   "slug": "pediatric-dentistry",
-   "count": 1
-  },
-  {
-   "name": "Tooth Tales",
-   "slug": "tooth-tales",
-   "count": 1
-  },
-  {
-   "name": "Toothache",
-   "slug": "toothache",
-   "count": 1
+   "url": "/blog/cavities-in-kids-how-to-prevent-tooth-decay-protect-your-childs-smile",
+   "cover": "/dashboard/resource/clinic/logo",
+   "excerpt": "Ask any paediatric dentist what they see most often in children, and the answer is almost always the same: cavities....",
+   "published_date": "2026-11-09T09:50:00",
+   "reading_time": "8",
+   "author": {
+    "name": "Dr. Punyatoya Sahoo",
+    "avatar": "/dashboard/resource/dentist/1/avatar"
+   },
+   "tags": [
+    {
+     "name": "baby teeth care",
+     "slug": "baby-teeth-care"
+    },
+    {
+     "name": "child dentist Bangalore",
+     "slug": "child-dentist-bangalore"
+    }
+   ]
   }
  ]
 }
