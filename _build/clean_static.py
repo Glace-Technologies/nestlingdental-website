@@ -106,6 +106,15 @@ def clean(route: str) -> None:
 
     for tag in soup.find_all(["script", "noscript"]):
         tag.decompose()
+    # SPA leftovers the audit flagged: broken manifest reference, staff Dashboard
+    # link in the public nav (points at the old vendor's login).
+    for tag in soup.find_all("link", href=True):
+        if "manifest" in tag["href"]:
+            tag.decompose()
+    for a in soup.find_all("a", href=True):
+        if "/dashboard" in a["href"].lower():
+            holder = a.find_parent("li") or a
+            holder.decompose()
     for tag in soup.find_all("iframe"):
         s = str(tag.get("src") or "")
         if "dentostack" in s:
@@ -157,6 +166,20 @@ def clean(route: str) -> None:
             lambda m: f"url({localize(m.group(1)) or m.group(1)})",
             el["style"],
         )
+
+    # one H1 per page (audit: homepage had three): keep the first, demote the rest
+    h1s = soup.find_all("h1")
+    for extra in h1s[1:]:
+        extra.name = "h2"
+
+    # alt-text backfill (audit: 134 of 188 content images had none): a descriptive
+    # default beats empty; a human pass can refine wording later.
+    page_label = (h1s[0].get_text(" ", strip=True)[:70] if h1s else "Nestling Dental")
+    n_alt = 0
+    for img in soup.find_all("img"):
+        if not (img.get("alt") or "").strip():
+            img["alt"] = f"{page_label} — Nestling Dental Trend Zone Clinic"
+            n_alt += 1
 
     # booking links -> ours
     for a in soup.find_all("a", href=True):
