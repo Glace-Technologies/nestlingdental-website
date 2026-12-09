@@ -163,6 +163,13 @@ def clean(route: str) -> None:
 
     # Static-build overrides: the source site reveals sections on scroll (wow.js) and
     # drives sliders with JS; with scripts stripped, content must simply be visible.
+    # Glace website analytics (the portal's Website module reads this site id).
+    if not soup.find("script", attrs={"data-site": True}):
+        tag = soup.new_tag("script", src="https://t.glace.sh/s.js")
+        tag.attrs["async"] = ""
+        tag.attrs["data-site"] = "30069b8f2b03ec63"
+        soup.head.append(tag)
+
     ov = soup.new_tag("style")
     ov.string = (
         ".wow{visibility:visible!important;opacity:1!important;"
