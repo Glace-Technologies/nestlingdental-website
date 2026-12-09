@@ -1,0 +1,1217 @@
+{
+ "name": "Nestling Dental Trend Zone Clinic",
+ "city": "Bengaluru",
+ "state": "Karnataka",
+ "logo": {
+  "path": "/dashboard/resource/clinic/logo"
+ },
+ "about": "<p class=\"ql-align-justify\">Nestling Dental Trend Zone, led by the renowned <strong>Dr. Punyatoya Sahoo</strong>, is your trusted destination for dental care in ACES Layout, Bangalore. We specialize in nurturing kids' dental health with expert care and a friendly environment. Our services include advanced RCT treatment for adults and discreet orthodontic solutions like Invisalign clear aligners for a confident smile. Whether it's a routine check-up or specialized care, we cater to your family's dental needs with precision and compassion.</p><ul><li class=\"ql-align-justify\">Expert dental care for kids in a comforting environment.</li><li class=\"ql-align-justify\">Advanced RCT and clear aligner treatments, including Invisalign.</li><li class=\"ql-align-justify\">Personalized attention for your family's dental health.</li></ul>",
+ "about_pic": "/dashboard/resource/clinic/about",
+ "location": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.1205897159703!2d77.71262229999999!3d12.9641346!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae12250bdb82b9%3A0xd709cbb24fa8f983!2sNestling%20Dental%20Trend%20Zone%20Clinic%2C%20AECS%20Layout!5e0!3m2!1sen!2sin!4v1792130995129!5m2!1sen!2sin",
+ "meta": {
+  "description": "Nestling Dental in Kundalahalli, Bangalore offers a wide range of dental services including pediatric dentistry, dental implants, and orthodontic treatments. Our team of experienced dentists and friendly staff are committed to providing personalized and comfortable dental care to patients of all ages. From routine check-ups to complex dental procedures, we are dedicated to helping you achieve a healthy and beautiful smile. Book your appointment today and discover the Nestling Dental difference.",
+  "keywords": "Dental clinic, Nestling Dental, Complete Dental Care, Orthodontic treatment, Teeth whitening, tooth extraction, rct, affordable dental care"
+ },
+ "gallery": {
+  "general": [
+   "/dashboard/resource/gallery/24",
+   "/dashboard/resource/gallery/23",
+   "/dashboard/resource/gallery/22",
+   "/dashboard/resource/gallery/21",
+   "/dashboard/resource/gallery/20",
+   "/dashboard/resource/gallery/18"
+  ]
+ },
+ "social_media": {
+  "facebook": "https://www.facebook.com/punyatoya.sahoo",
+  "instagram": "https://www.instagram.com/nestlingdental.bangalore/"
+ },
+ "contact": {
+  "email": "nestlingdentaltz@gmail.com",
+  "address": " AECS Layout Main Rd, Sri Nivasa Reddy Layout, AECS Layout, Marathahalli, Bengaluru, Karnataka, 560037",
+  "address2": "",
+  "mobile": [
+   "9663763158",
+   "7338081110"
+  ]
+ },
+ "timing": [
+  {
+   "days": "Mon-Sat",
+   "value": "09:30 AM - 08:30 PM"
+  },
+  {
+   "days": "Sun",
+   "value": "10:30 AM - 07:00 PM"
+  }
+ ],
+ "holiday": {
+  "enabled": false,
+  "start": "",
+  "end": ""
+ },
+ "team": [
+  {
+   "name": "Dr. Punyatoya Sahoo",
+   "subhead": "BDS, MDS (Pedodontics and Preventive Dentist)",
+   "about": "She is well-known pedodontist in Bangalore and has years of experience in this field. The services provided by her at Nestling Dental Trend Zone include regular oral checkups, braces, aligners, functional appliances, teeth cleanup, filling and restorations, RCT (Root Canal Treatment), fixed teeth (crown and bridges) etc.",
+   "avatar": "/dashboard/resource/dentist/1/avatar",
+   "social_media": {
+    "facebook": "https://www.facebook.com/punyatoya.sahoo",
+    "instagram": "https://www.instagram.com/nestlingdentaltrend",
+    "linkedin": "https://www.linkedin.com/in/punyatoya-sahoo-685a9890"
+   }
+  },
+  {
+   "name": "Dr. Deepak",
+   "subhead": "BDS, MDS (Oral Medicine and Radiology)",
+   "about": "He is a consultant dentist at Nestling Dental Trend Zone. He has overall 14 years of experience as a Dental professional. He got his BDS, MDS (Oral Medicine and Radiology) degree from Rajiv Gandhi University of Health sciences.",
+   "avatar": "/dashboard/resource/dentist/2/avatar",
+   "social_media": {}
+  },
+  {
+   "name": "Dr. Sebin Koyan",
+   "subhead": "BDS, MDS (Orthodontics and Dentofacial Orthopaedics)",
+   "about": "He is a consultant dentist at Nestling Dental Trend Zone. He has overall 10 years of experience as a Dental professional. He took His dental degree from prestigious Govt Dental College and his masters in Orthodontics from Rajiv Gandhi University Bangalore. He is an expert in adult orthodontics and invisible braces.",
+   "avatar": "/dashboard/resource/dentist/3/avatar",
+   "social_media": {}
+  },
+  {
+   "name": "Dr. Krishnanand",
+   "subhead": "BDS, MDS (Periodontics)",
+   "about": "He is a consultant dentist at Nestling Dental Trend Zone. He has overall 11 years of experience as a Dental professional. He is Specialized in Gum (Periodontal) Infections, Laser Treatments, Oral Implantology, Facial Aesthetics, and Microsurgery. He has a nice knowledge of Oral Implants and Laser Technology.",
+   "avatar": "/dashboard/resource/dentist/4/avatar",
+   "social_media": {}
+  },
+  {
+   "name": "Dr. Srirish",
+   "subhead": "BDS, MDS (Endodontics)",
+   "about": "He is a consultant dentist at Nestling Dental Trend Zone. He is well-know Endodontist and he is expert in treatments like root canal treatment and other advanced dental procedures.",
+   "avatar": "/dashboard/resource/dentist/5/avatar",
+   "social_media": {}
+  },
+  {
+   "name": "Dr. Arjun N Mithra",
+   "subhead": "BDS, MDS (Prosthodontics)",
+   "about": "He is a consultant dentist at Nestling Dental Trend Zone. He is well-know Prosthodontist and he is expert in many  advanced dental procedures.",
+   "avatar": "/dashboard/resource/dentist/6/avatar",
+   "social_media": {}
+  }
+ ],
+ "treatments": [
+  {
+   "id": "0",
+   "name": "Adult Teeth Care",
+   "name_short": "Adult Teeth Care",
+   "about_short": "",
+   "url": "/page/adult-teeth-care",
+   "icon_path": "/i/_services/hjqfcauswuerwqti.png",
+   "_page_number": "0"
+  },
+  {
+   "id": "1",
+   "name": "Adult Gum Care",
+   "name_short": "Adult Gum Care",
+   "about_short": "",
+   "url": "/page/adult-gum-care",
+   "icon_path": "/i/_services/feokkgxqicfdrtbv.png",
+   "_page_number": "1"
+  },
+  {
+   "id": "2",
+   "name": "Adult - Orthodontics",
+   "name_short": "Ortho",
+   "about_short": "",
+   "url": "/page/adult-orthodontics",
+   "icon_path": "/i/_services/okfpxodhhqpgykoo.png",
+   "_page_number": "2"
+  },
+  {
+   "id": "3",
+   "name": "Advanced Dentistry",
+   "name_short": "Advanced Dentistry",
+   "about_short": "",
+   "url": "/page/advanced-dental-treatment",
+   "icon_path": "/i/_services/qmyripzjhkpdznft.png",
+   "_page_number": "3"
+  },
+  {
+   "id": "4",
+   "name": "RCT",
+   "name_short": "RCT",
+   "about_short": "",
+   "url": "/page/root-canal-treatment-1",
+   "icon_path": "/i/_services/syqfyhtvtaueeirn.png",
+   "_page_number": "4"
+  },
+  {
+   "id": "5",
+   "name": "Laser Treatment",
+   "name_short": "Laser Treatment",
+   "about_short": "",
+   "url": "/page/laser-treatment",
+   "icon_path": "/i/_services/tmqoqcesbolcbbzm.png",
+   "_page_number": "5"
+  },
+  {
+   "id": "6",
+   "name": "Dental Implant",
+   "name_short": "Dental Implant",
+   "about_short": "",
+   "url": "/page/dental-implant",
+   "icon_path": "/i/_services/xmmwvozgzvzytkof.png",
+   "_page_number": "6"
+  },
+  {
+   "id": "7",
+   "name": "Flexible Denture ",
+   "name_short": "Flexible Denture ",
+   "about_short": "",
+   "url": "/page/flexible-denture",
+   "icon_path": "/i/_services/sanmkckmtwbgkwut.png",
+   "_page_number": "7"
+  },
+  {
+   "id": "8",
+   "name": "Damon Braces",
+   "name_short": "Damon Braces",
+   "about_short": "",
+   "url": "/page/damon-braces",
+   "icon_path": "/i/_services/vwdihyxoypnsavoe.png",
+   "_page_number": "8"
+  },
+  {
+   "id": "9",
+   "name": "Aligners",
+   "name_short": "Aligners",
+   "about_short": "",
+   "url": "/page/aligners",
+   "icon_path": "/i/_services/idhrguuszzzvwvzt.png",
+   "_page_number": "9"
+  },
+  {
+   "id": "10",
+   "name": "Invisalign",
+   "name_short": "Invisalign",
+   "about_short": "",
+   "url": "/page/invisalign",
+   "icon_path": "/i/_services/opahlogisqydmaby.png",
+   "_page_number": "10"
+  },
+  {
+   "id": "11",
+   "name": "Mother & Infant",
+   "name_short": "Mother & Infant",
+   "about_short": "",
+   "url": "/page/mother-and-infant-in-bangalore",
+   "icon_path": "/i/_services/iqcrttauwgxbjlmz.png",
+   "_page_number": "11"
+  },
+  {
+   "id": "12",
+   "name": "Preventive Care",
+   "name_short": "Preventive Care",
+   "about_short": "",
+   "url": "/page/preventive-care-in-banaglore",
+   "icon_path": "/i/_services/jwcotxntskmgvrsd.png",
+   "_page_number": "12"
+  },
+  {
+   "id": "13",
+   "name": "Preservative Care",
+   "name_short": "Preservative Care",
+   "about_short": "",
+   "url": "/page/preservative-care-in-banaglore",
+   "icon_path": "/i/_services/rpizahotvszcxjur.png",
+   "_page_number": "13"
+  },
+  {
+   "id": "14",
+   "name": "Pedo - Orthodontics",
+   "name_short": "Orthodontics",
+   "about_short": "",
+   "url": "/page/pedo-orthodontics",
+   "icon_path": "/i/_services/yrxezynwsnartjmd.png",
+   "_page_number": "14"
+  },
+  {
+   "id": "15",
+   "name": "Special Kids",
+   "name_short": "Special Kids",
+   "about_short": "",
+   "url": "/page/special-kid-oral-health-in-banaglore",
+   "icon_path": "/i/_services/kgwumncuizahrwso.png",
+   "_page_number": "15"
+  },
+  {
+   "id": "16",
+   "name": "Complete Rehabilitation",
+   "name_short": "Complete Rehab",
+   "about_short": "",
+   "url": "/page/complete-rehabilitation-in-bangalore",
+   "icon_path": "/i/_services/uwttgfmqmkaqvmgi.png",
+   "_page_number": "16"
+  },
+  {
+   "id": "17",
+   "name": "Advanced Pedodontics",
+   "name_short": "Advanced Pedo",
+   "about_short": "",
+   "url": "/page/advanced-pedo-in-bangalore",
+   "icon_path": "/i/_services/kueigrvomanvhota.png",
+   "_page_number": "17"
+  },
+  {
+   "id": "18",
+   "name": "Dental Surgery",
+   "name_short": "Dental Surgery",
+   "about_short": "",
+   "url": "/page/dental-surgery",
+   "icon_path": "/i/_services/pqixezdlimorxtww.png",
+   "_page_number": "18"
+  },
+  {
+   "id": "19",
+   "name": "Dental Trauma",
+   "name_short": "Dental Trauma",
+   "about_short": "",
+   "url": "/page/dental-trauma",
+   "icon_path": "/i/_services/bvnvqgscbzmavmwl.png",
+   "_page_number": "19"
+  },
+  {
+   "id": "20",
+   "name": "Dentists",
+   "name_short": "Dentists",
+   "about_short": "",
+   "url": "/page/dentist-in-bangalore",
+   "icon_path": "/i/_services/ivbzsuufwradtqgn.png",
+   "_page_number": "20"
+  },
+  {
+   "id": "21",
+   "name": "Educational Videos",
+   "name_short": "Educational Videos",
+   "about_short": "",
+   "url": "/page/instagram-educational-videos",
+   "icon_path": "/i/_services/zwtrujekfdnygyjg.png",
+   "_page_number": "21"
+  }
+ ],
+ "theme": {
+  "colors": {
+   "primary": "#7067ae",
+   "primary_highlight": "#383357",
+   "primary_shade": "#7b71bf",
+   "secondary": "#f0629e",
+   "secondary_highlight": "#78314f",
+   "background": "#ffffff",
+   "text": {
+    "primary": "#ffffff",
+    "secondary": "#141212",
+    "foreground": "#575757"
+   }
+  },
+  "overrides": {
+   "card_background_colour": "#fff"
+  }
+ },
+ "slider": [
+  {
+   "title": "",
+   "text": "",
+   "img": "/i/slider/1.jpg",
+   "background": "rgba(0, 0, 0, 0.0)",
+   "nobutton": true,
+   "_page_number": "0",
+   "opacity": 0
+  },
+  {
+   "title": "",
+   "text": "",
+   "img": "/i/slider/2.jpg",
+   "background": "rgba(0, 0, 0, 0.0)",
+   "nobutton": true,
+   "_page_number": "1",
+   "opacity": 0
+  },
+  {
+   "title": "",
+   "text": "",
+   "img": "/i/slider/3.jpg",
+   "background": "rgba(0, 0, 0, 0.0)",
+   "nobutton": true,
+   "_page_number": "2",
+   "opacity": 0
+  },
+  {
+   "title": "",
+   "text": "",
+   "img": "/i/slider/4.jpg",
+   "background": "rgba(0, 0, 0, 0.0)",
+   "nobutton": true,
+   "_page_number": "3",
+   "opacity": 0
+  },
+  {
+   "title": "",
+   "text": "",
+   "img": "/i/_slider/lnyxkosjsaqwuvby.png",
+   "background": "rgba(0, 0, 0, 0.0)",
+   "nobutton": true,
+   "_page_number": "4",
+   "opacity": 0
+  },
+  {
+   "title": "",
+   "text": "",
+   "img": "/i/_slider/fszodlvqrjhzbwfe.png",
+   "background": "rgba(0, 0, 0, 0.0)",
+   "nobutton": true,
+   "_page_number": "5",
+   "opacity": 0
+  }
+ ],
+ "pages": [
+  {
+   "type": "category",
+   "name": "UNCAT",
+   "items": [
+    {
+     "url": "/page/dentistry",
+     "name": "Dentistry",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/advanced-dentistry",
+     "name": "Advanced Dentistry",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/simplify-parenting",
+     "name": "Simplify Parenting",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/clinic-tour",
+     "name": "Clinic Walk Through",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/instagram-educational-videos",
+     "name": "Instagram",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/pediatric-dentistry",
+     "name": "Pediatric Dentistry",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/root-canal-treatment",
+     "name": "Root Canal Treatment",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/dental-implants",
+     "name": "Dental Implants",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/tooth-extraction",
+     "name": "Painless Tooth Extraction",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/tooth-whitening",
+     "name": "Tooth Whitening",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/dentures",
+     "name": "Dentures",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/advanced-gum-treatment",
+     "name": "Advanced Gum Treatment",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/dental-laminates-and-veneers",
+     "name": "Laminates and Veneers",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/orthodontic-treatment",
+     "name": "Orthodontic Treatment",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/wisdom-tooth",
+     "name": "Wisdom Tooth",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/clear-aligner",
+     "name": "Clear Alignment",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/rapid-maxillary-expantion",
+     "name": "Rapid Maxillary Expansion",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/laser-treatment-gum",
+     "name": "Laser Treatment (Gum)",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/midline-diastema",
+     "name": "Midline Diastema",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/tongue-tie",
+     "name": "Tongue Tie",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/flexible-dentures",
+     "name": "Flexible Denture",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/post-prepregnancy",
+     "name": "Post-Pregnancy",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/parent-kid-relationship",
+     "name": "Parent-Kid Relationship",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/patient-testimonial-2",
+     "name": "Patient Review - Orthodontic Treatment",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/foundations-of-dental-health",
+     "name": "Foundations of Dental Health",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/oral-health-and-tooth-anatomy-essentials",
+     "name": "Oral Health & Tooth Anatomy",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/preventive-care-in-banaglore",
+     "name": "Preventive Care",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/preservative-care-in-banaglore",
+     "name": "Preservative Care",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/kid-dentistry-in-banaglore",
+     "name": "Kid Dentistry",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/special-kid-oral-health-in-banaglore",
+     "name": "Special Kids",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/complete-rehabilitation-in-bangalore",
+     "name": "Complete Rehabilitation",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/advanced-pedo-in-bangalore",
+     "name": "Advanced Pedo",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/pedo-orthodontics-in-bangalore",
+     "name": "Orthodontics",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/mother-and-infant-in-bangalore",
+     "name": "Mother & Infant",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/teeth-aesthetics-in-bangalore",
+     "name": "Teeth Aesthetics",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/gum-aesthetics-in-bangalore",
+     "name": "Gum Aesthetics",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/advanced-dentistry-in-bangalore",
+     "name": "Advanced Dentistry",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/space-maintainer-in-bangalore",
+     "name": "Space Maintainer",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/rme-in-bangalore",
+     "name": "Rapid Maxillary Expansion",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/aligner-in-bangalore",
+     "name": "Aligners",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/damon-braces-in-bangalore",
+     "name": "Damon Braces",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/dentist-in-bangalore",
+     "name": "Dentists",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/dental-implant",
+     "name": "Dental Implants",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/oral-care-should-we-do",
+     "name": "Oral care : Should we do oral care ?",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "how-simple-solution-transformed-this-simle",
+     "name": "Say Goodbye to Gaps: How One Simple Solution Transformed This Smile!",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/making-room-for-a-new-tooth-at-nestling-dental",
+     "name": "Making Room for a New Tooth",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/from-gaps-to-grins",
+     "name": "From Gaps to Grins",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/a-little-hero-first-trip-to-dentist",
+     "name": "A Little Hero's First Trip to the Dentist",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/introduction-to-dental",
+     "name": "Introduction to Dental",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/dental-filling-vs-scaling",
+     "name": "Difference Between Dentalfilling vs Scaling",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/erosive-tooth-damage-due-to-harsh-brushing",
+     "name": "Erosive Tooth Damage Due to Harsh Brushing",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/why-3rd-molar-is-called-wisdom-tooth",
+     "name": "Why'd we call the 3rd 'molar' as 'wisdom tooth'?",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/what-is-dental-scaling-or-cleaning",
+     "name": "Don’t skip ! What is dental cleaning or scaling ?",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/three-facts-about-dental-care",
+     "name": "3 Facts About Maintaining Mouth Care Or Dental Care",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/are-dental-implants-everyone",
+     "name": "Are Dental Implants for Everyone?",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/transforming-smiles",
+     "name": "Transforming Smiles: A Journey to Confidence",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/root-canal-cost-in-bangalore",
+     "name": "How much does root canal treatment cost in Bangalore?",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/smile-transformation-nov-2025",
+     "name": "Smile Transformation",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/adult-teeth-care",
+     "name": "Adult Teeth Care",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/adult-gum-care",
+     "name": "Adult Gum Care",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/pedo-orthodontics",
+     "name": "Pedo Orthodontic Care",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/adult-orthodontics",
+     "name": "Adult Orthodontic Care",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/modern-self-care",
+     "name": "Modern Self Care",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/advanced-self-care",
+     "name": "Advanced Self Care",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/invisalign",
+     "name": "Invisalign",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/damon-braces",
+     "name": "Damon Braces",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/aligners",
+     "name": "Aligners",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/root-canal-treatment-1",
+     "name": "Root Canal Treatment ",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/adult-teeth-preventive-case",
+     "name": "Adult Teeth Preventive Care",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/adult-teeth-preservative-case",
+     "name": "Adult Teeth Preservative Care",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/adult-teeth-aesthetics",
+     "name": "Adult Teeth Aesthetics Care",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/adult-gum-preventive-case",
+     "name": "Adult Gum Preventive Care",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/adult-gum-preservative-case",
+     "name": "Adult Gum Preservative Care",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/adult-gum-aesthetics",
+     "name": "Adult Gum Aesthetics Care",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/orthodontic-treatment-1",
+     "name": "Orthodontic Treatment",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/advanced-dental-treatment",
+     "name": "Advanced Dental Treatment ",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/laser-treatment",
+     "name": "Laser Treatment",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/flexible-denture",
+     "name": "Flexible denture",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/fixed-orthodontics",
+     "name": "Fixed Orthodontics",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "habit-breaking-orthodontics",
+     "name": "Habit Breaking Orthodontics",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/removable-appliance",
+     "name": "Removable Appliance",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/traditional-braces",
+     "name": "Traditional Braces",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/damon-braces-1",
+     "name": "Damon Braces",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/clear-aligners",
+     "name": "Clear Aligners ",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "habit-breaking-appliances",
+     "name": "Habit Breaking Appliances",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/dental-surgery",
+     "name": "Dental Surgery",
+     "category": "UNCAT",
+     "type": "page"
+    },
+    {
+     "url": "/page/dental-trauma",
+     "name": "Dental Trauma",
+     "category": "UNCAT",
+     "type": "page"
+    }
+   ]
+  },
+  {
+   "type": "category",
+   "name": "Books",
+   "items": [
+    {
+     "url": "/page/book-divine-blessings",
+     "name": "9∞11 Divine Blesssings are Bestowed Upon Us",
+     "category": "Books",
+     "type": "page"
+    }
+   ]
+  },
+  {
+   "type": "category",
+   "name": "Do & Don't",
+   "items": [
+    {
+     "url": "/page/dental-crown-do-and-donts",
+     "name": "After a Dental Crown Procedure",
+     "category": "Do & Don't",
+     "type": "page"
+    },
+    {
+     "url": "/page/dental-extraction-do-and-donts",
+     "name": "After a Dental Extraction",
+     "category": "Do & Don't",
+     "type": "page"
+    },
+    {
+     "url": "/page/dental-filling-do-and-donts",
+     "name": "After a Dental Filling",
+     "category": "Do & Don't",
+     "type": "page"
+    },
+    {
+     "url": "/page/after-fluoride-application",
+     "name": "After Fluoride Application",
+     "category": "Do & Don't",
+     "type": "page"
+    },
+    {
+     "url": "/page/after-replantationfixing-of-an-avulsed-tooth-1",
+     "name": "After Replantation(Fixing) of an Avulsed Tooth",
+     "category": "Do & Don't",
+     "type": "page"
+    },
+    {
+     "url": "/page/after-post-core-treatment",
+     "name": "After Post & Core Treatment",
+     "category": "Do & Don't",
+     "type": "page"
+    },
+    {
+     "url": "/page/after-complete-denture-cd-and-removable-partial-denture-rpd-placement",
+     "name": "After Complete Denture (CD) and Removable Partial Denture (RPD) Placement",
+     "category": "Do & Don't",
+     "type": "page"
+    },
+    {
+     "url": "/page/after-laser-deep-scaling",
+     "name": "After Laser Deep Scaling",
+     "category": "Do & Don't",
+     "type": "page"
+    },
+    {
+     "url": "/page/after-braces-placement",
+     "name": "After Braces Placement",
+     "category": "Do & Don't",
+     "type": "page"
+    },
+    {
+     "url": "/page/after-getting-removable-retainers",
+     "name": "After Getting Removable Retainers",
+     "category": "Do & Don't",
+     "type": "page"
+    },
+    {
+     "url": "/page/after-starting-a-growth-modification-appliance",
+     "name": "After Starting a Growth Modification Appliance",
+     "category": "Do & Don't",
+     "type": "page"
+    },
+    {
+     "url": "/page/after-implant-post-crown",
+     "name": "After Implant & Post Crown",
+     "category": "Do & Don't",
+     "type": "page"
+    },
+    {
+     "url": "/page/after-prosthodontic-treatment",
+     "name": "After Prosthodontic Treatment",
+     "category": "Do & Don't",
+     "type": "page"
+    },
+    {
+     "url": "/page/after-veneers",
+     "name": "After Veneers",
+     "category": "Do & Don't",
+     "type": "page"
+    },
+    {
+     "url": "/page/after-periodontal-treatment",
+     "name": "After Periodontal Treatment",
+     "category": "Do & Don't",
+     "type": "page"
+    },
+    {
+     "url": "/page/after-orthodontic-treatment",
+     "name": "After Pediatric Dental Treatment",
+     "category": "Do & Don't",
+     "type": "page"
+    },
+    {
+     "url": "/page/after-habit-breaking-appliances",
+     "name": "After Habit Breaking Appliances",
+     "category": "Do & Don't",
+     "type": "page"
+    },
+    {
+     "url": "/page/after-conscious-sedation",
+     "name": "After Conscious Sedation",
+     "category": "Do & Don't",
+     "type": "page"
+    },
+    {
+     "url": "/page/after-rct",
+     "name": "After RCT",
+     "category": "Do & Don't",
+     "type": "page"
+    },
+    {
+     "url": "/page/after-deep-scaling-for-kids-for-parents-of-young-children",
+     "name": " AFTER DEEP SCALING FOR KIDS (FOR PARENTS OF YOUNG CHILDREN)",
+     "category": "Do & Don't",
+     "type": "page"
+    }
+   ]
+  },
+  {
+   "url": "/page/privacy-policy",
+   "name": "Privacy Policy",
+   "category": "--",
+   "type": "page"
+  },
+  {
+   "url": "/page/blog-articles",
+   "name": "Articles",
+   "category": "--",
+   "type": "page"
+  },
+  {
+   "type": "page",
+   "name": "Blog",
+   "url": "/blog"
+  }
+ ],
+ "testimonials": [
+  {
+   "name": "Sheetal D",
+   "message": "I visited Nestling dental clinic for my daughter's toothache, and Dr. Punyatoya performed a root canal with great care and expertise. The doctor was kind and made sure my daughter was comfortable throughout the process",
+   "avatar": "/i/testimonials/s.png",
+   "_page_number": "1"
+  },
+  {
+   "name": "Sudam Mohapatra",
+   "message": "Awesome .. the treatment was very clean and transperant. Patient didnt get any pain as the process was very smooth. Thanks to dr. Maam.",
+   "avatar": "/i/testimonials/2b.png",
+   "_page_number": "2"
+  },
+  {
+   "name": "Navya Athikkal",
+   "message": "Doctor is having good knowledge about th issue and helping with better and best solutions for the same , I would recommend for kids as well.",
+   "avatar": "/i/testimonials/s.png",
+   "_page_number": "3"
+  },
+  {
+   "name": "Biplab Mohapatra",
+   "message": "Absolutely loved the patience of the doctor. She is tremendous in her job. Did 2 RCTs at a time and trust me the pain was the least. Do visit her. As she is a child specialist she takes care of each and every patient. Thank you for the amazing job done. Cheers",
+   "avatar": "/i/testimonials/4.png",
+   "_page_number": "4"
+  },
+  {
+   "name": "Saikat Das",
+   "message": "I am getting treatment of invisible aligner from Dr. Punyatoya Sahoo . She is highly experienced. She treats her patients very friendly. It became one month I am getting treatment from her. No complaints yet & I am very much confident there'll be never. I highly recommend this clinic who is looking for great treatment from any well-experienced doctor. Thanks !",
+   "avatar": "/i/testimonials/5.png",
+   "_page_number": "5"
+  },
+  {
+   "name": "Sanath Dewan",
+   "message": "I had visited the clinic for my 1st consultation which was part of my aligners pack. I was little scared as this was my first visit to a dental clinic but Dr. Punyatoya made sure that I was comfortable and relaxed. Overall I am happy with my treatment and would recommend others as well",
+   "avatar": "/i/testimonials/6.png",
+   "_page_number": "6"
+  },
+  {
+   "name": "Greeshma Muralidharan",
+   "message": "Good clinic for kids. Very much supportive... Happy with her service... Thank u so much doctor",
+   "avatar": "/i/testimonials/7.png",
+   "_page_number": "7"
+  },
+  {
+   "name": "Suraj Das",
+   "message": "We had our dental cleaning and dental filling done. Punya ma’am was so skillful in doing the same and the entire process got completed seamlessly. Would definitely recommend.",
+   "avatar": "/i/testimonials/8.png",
+   "_page_number": "8"
+  },
+  {
+   "name": "Bhargavi M",
+   "message": "I got a composite restoration done, and I’m really happy with it. The procedure was painless, and the filling looks completely natural. I can’t even tell which tooth was treated. A smooth and satisfying experience",
+   "avatar": "https://dentostack.sgp1.digitaloceanspaces.com/public/avatar/2.png",
+   "_page_number": "9"
+  },
+  {
+   "name": "Varsha K H",
+   "message": "I visited this clinic recently for a wisdom tooth removal, and I genuinely had such a good experience. The doctor was extremely friendly and made me feel comfortable throughout the procedure. She explained everything clearly — what to expect, what to do afterwards, and what to avoid — which really helped reduce my anxiety.\r\nWhat I appreciated the most was her follow-up. She actually checked on me later to make sure I was healing well. Overall, I’m really happy with the treatment and definitely recommend this clinic to anyone looking for a trustworthy and caring dentist. :)",
+   "avatar": "https://dentostack.sgp1.digitaloceanspaces.com/public/avatar/22.png",
+   "_page_number": "10"
+  }
+ ],
+ "overrides": {
+  "dashboard_link": true,
+  "appointment_notice": "",
+  "page_title": "",
+  "cta": {
+   "target": "/appointment",
+   "btn_text": "Make an Appointment",
+   "title": "Get the care you deserve, schedule your appointment now.",
+   "sub_title": "We offer a wide range of treatments and procedures to take your care."
+  },
+  "service_card": "full-image",
+  "virtual_appointment": false
+ },
+ "google_tag": {
+  "trackingId": "GTM-5MSH9P5H"
+ },
+ "features": {
+  "title": "Why Choose Us ?",
+  "features": [
+   {
+    "title": "Popular Kid Dental Clinic",
+    "text": "It is one of the top ranked kid dental clinic in the locality."
+   },
+   {
+    "title": "Gentle and Painless Treatments",
+    "text": "Our focus is on providing gentle and pain-free treatments to create a relaxed and comfortable experience for all our patients."
+   },
+   {
+    "title": "Personalized Care",
+    "text": "Each treatment plan is customized to meet your individual needs, ensuring a comfortable and effective experience."
+   },
+   {
+    "title": "Patient-Centered Approach",
+    "text": "Your comfort is our priority, with a friendly team and a relaxing clinic environment for stress-free visits."
+   }
+  ],
+  "image": "/i/cover.jpeg",
+  "enabled": true
+ },
+ "featured_page": [
+  {
+   "cover": "/i/ds_pages/ctvfptxwbwhfkche.webp",
+   "title": "10 Signs You Should Visit a Dentist Immediately: Don't Ignore These Dental Warning Signs",
+   "url": "/blog/10-signs-you-should-visit-a-dentist-immediately-dont-ignore-these-dental-warning-signs"
+  },
+  {
+   "cover": "/dashboard/resource/clinic/logo",
+   "title": "Swollen & Bleeding Gums? Causes of Gum Infection & How to Treat It Fast",
+   "url": "/blog/swollen-bleeding-gums-causes-of-gum-infection-how-to-treat-it-fast"
+  },
+  {
+   "cover": "/dashboard/resource/clinic/logo",
+   "title": "Cavities in Kids: How to Prevent Tooth Decay & Protect Your Child's Smile",
+   "url": "/blog/cavities-in-kids-how-to-prevent-tooth-decay-protect-your-childs-smile"
+  },
+  {
+   "cover": "/i/page/patient_testimonial_2.jpg",
+   "title": "Patient Review - Orthodontic Treatment",
+   "url": "/page/patient-testimonial-2"
+  },
+  {
+   "cover": "https://welcometoournest.com/i/page/books/divine3.jpg",
+   "title": "9∞11 Divine Blesssings are Bestowed Upon Us",
+   "url": "/page/book-divine-blessings"
+  },
+  {
+   "cover": "/i/blog/implants.jpg",
+   "title": "Are Dental Implants for Everyone?",
+   "url": "/page/are-dental-implants-everyone"
+  },
+  {
+   "cover": "/i/page/dental-story-6-1.jpeg",
+   "title": "Transforming Smiles: A Journey to Confidence",
+   "url": "/page/transforming-smiles"
+  },
+  {
+   "cover": "/i/blog/dental-treatment.jpg",
+   "title": "How much does root canal treatment cost in Bangalore?",
+   "url": "/page/root-canal-cost-in-bangalore"
+  },
+  {
+   "cover": "/i/page/instagram-reel-nov-2025.png",
+   "title": "Smile Transformation",
+   "url": "/page/smile-transformation-nov-2025"
+  }
+ ],
+ "abdm": {
+  "enabled": false
+ },
+ "blog": {
+  "enabled": true,
+  "label": "Blog",
+  "url": "/blog"
+ },
+ "status": 200
+}
