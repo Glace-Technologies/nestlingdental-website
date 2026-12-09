@@ -13,6 +13,7 @@ import html as html_mod
 import json
 import pathlib
 import re
+import shutil
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -212,7 +213,22 @@ def build() -> None:
             f"Sahoo and the team at our AECS Layout, Bengaluru clinic.",
             f"{ORIGIN}/blog/tag/{slug}/", members,
         ))
-    print(f"index + {len(by_tag)} tag pages")
+
+    # Prune: a deleted/unpublished post's page (and an emptied tag's page) must stop
+    # being served, not linger as an orphan reachable by direct URL.
+    keep = set(all_slugs) | {"tag"}
+    pruned = 0
+    for child in (OUT / "blog").iterdir():
+        if child.is_dir() and child.name not in keep:
+            shutil.rmtree(child)
+            pruned += 1
+    tag_dir = OUT / "blog" / "tag"
+    if tag_dir.exists():
+        for child in tag_dir.iterdir():
+            if child.is_dir() and child.name not in by_tag:
+                shutil.rmtree(child)
+                pruned += 1
+    print(f"index + {len(by_tag)} tag pages" + (f", pruned {pruned} orphan page(s)" if pruned else ""))
 
 
 if __name__ == "__main__":
