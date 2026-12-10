@@ -115,7 +115,8 @@ def build() -> None:
         author = full.get("author") or {}
         date_iso, date_h = human(full["published_date"])
         raw_cover = full.get("cover") or ""
-        cover = cs.localize(raw_cover) or ""
+        # Portal-uploaded images already live in site/assets/ — serve as-is.
+        cover = raw_cover if raw_cover.startswith("/assets/") else (cs.localize(raw_cover) or "")
         cover_class = "is-logo" if raw_cover.endswith(LOGO_COVER) else ""
         avatar = cs.localize(author.get("avatar") or "") or ""
         tags = full.get("tags") or []
@@ -169,7 +170,7 @@ def build() -> None:
         feat_items.append(render(
             T["blog-featured-item"],
             url=f"/blog/{slug}",
-            cover=cs.localize(raw_cover) or "",
+            cover=raw_cover if raw_cover.startswith("/assets/") else (cs.localize(raw_cover) or ""),
             cover_class="is-logo" if raw_cover.endswith(LOGO_COVER) else "",
             title=esc(clean_title(f.get("title") or "")),
         ))
