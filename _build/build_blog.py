@@ -118,7 +118,8 @@ def build() -> None:
         # Portal-uploaded images already live in site/assets/ — serve as-is.
         cover = raw_cover if raw_cover.startswith("/assets/") else (cs.localize(raw_cover) or "")
         cover_class = "is-logo" if raw_cover.endswith(LOGO_COVER) else ""
-        avatar = cs.localize(author.get("avatar") or "") or ""
+        raw_av = str(author.get("avatar") or "")
+        avatar = raw_av if raw_av.startswith("/assets/") else (cs.localize(raw_av) or "")
         tags = full.get("tags") or []
         title = clean_title(full["title"])
         for t in tags:
