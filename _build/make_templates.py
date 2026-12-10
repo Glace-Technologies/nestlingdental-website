@@ -41,6 +41,20 @@ def tokenize_post() -> None:
     container.clear(); container.append("{{body_html}}")
     tags = soup.select_one("ul.blog-tags")
     tags.clear(); tags.append("{{tags_html}}")
+    # Portal-written bodies carry no embedded CSS (dentostack-era posts did), and the
+    # theme resets <ol> for nav use — these scoped rules keep portal content rendering.
+    content_css = BeautifulSoup(
+        '''<style id="portal-content-style">
+.blog-post__content ol{list-style:decimal;padding-left:2rem;margin:0 0 1rem}
+.blog-post__content ul{list-style:disc;padding-left:2rem;margin:0 0 1rem}
+.blog-post__content li{margin:.35rem 0}
+.blog-post__content li p{margin:0}
+.blog-post__content img{max-width:100%;height:auto;border-radius:10px;margin:1.2rem 0}
+.blog-post__content blockquote{border-left:3px solid currentColor;opacity:.85;margin:1.2rem 0;padding:.2rem 0 .2rem 1rem}
+.blog-post__content h2{margin:1.6em 0 .5em}
+.blog-post__content h3{margin:1.3em 0 .4em}
+</style>''', "html.parser")
+    soup.head.append(content_css)
     (TPL / "post.html").write_text(str(soup))
     print("post.html")
 
