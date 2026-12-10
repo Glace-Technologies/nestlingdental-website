@@ -34,7 +34,9 @@ jobs:
           git diff --cached --quiet && echo "nothing to render" && exit 0
           git commit -m "Render blog from portal content"
           for i in 1 2 3; do
-            git push && exit 0
+            git push && break
             git pull --rebase && continue
           done
-          exit 1
+      - name: Refresh the Hostinger deploy branch (site/ as root)
+        run: |
+          git push -f origin "$(git subtree split --prefix=site HEAD)":refs/heads/hostinger-deploy
