@@ -134,7 +134,15 @@ def clean(route: str) -> None:
         if "manifest" in tag["href"]:
             tag.decompose()
     for a in soup.find_all("a", href=True):
-        if "/dashboard" in a["href"].lower():
+        href = a["href"].lower()
+        # The staff "Dashboard" nav link (vendor login) goes; a LIGHTBOX link to
+        # /dashboard/resource/... (gallery full-size images) is content and stays —
+        # its target gets localized like any asset, so clicking opens our copy.
+        if "/dashboard/resource/" in href:
+            new = localize(a["href"])
+            if new:
+                a["href"] = new
+        elif "/dashboard" in href:
             holder = a.find_parent("li") or a
             holder.decompose()
     for tag in soup.find_all("iframe"):

@@ -6,7 +6,7 @@ name: Build blog
 on:
   push:
     branches: [main]
-    paths: ["export/blog/**"]
+    paths: ["export/blog/**", "site/**"]
   workflow_dispatch: {}
 
 # One render at a time: a second publish queues instead of racing the first's push.
