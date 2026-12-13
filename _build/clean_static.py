@@ -32,7 +32,7 @@ OUT = ROOT / "site"
 ASSETS = OUT / "assets" / "ext"
 FINAL_ORIGIN = "https://nestlingdental.com"
 BOOKING_URL = "https://app.glace.sh/book/nestlingdental"
-STAGING_NOINDEX = True  # flip off for the production build
+STAGING_NOINDEX = False  # PRODUCTION BUILD (cutover): pages are indexable
 
 UA = {"User-Agent": "Mozilla/5.0"}
 _asset_cache: dict[str, str] = {}
