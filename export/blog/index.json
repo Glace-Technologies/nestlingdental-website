@@ -2,6 +2,44 @@
  "status": "OK",
  "posts": [
   {
+   "title": "Why Your Child’s First Dental Visit Matters More Than You Think",
+   "url": "/blog/why-your-child-s-first-dental-visit-matters-more-than-you-think",
+   "cover": "/assets/blog/98ba0447c39ff5.jpg",
+   "excerpt": "Your baby's first tooth is more than a milestone—it's the beginning of their dental health journey. Discover why the first dental visit matters, when to schedule it, and how early preventive care can protect your child's smile for years to come.",
+   "published_date": "2026-12-13T16:05:44",
+   "reading_time": "9",
+   "author": {
+    "name": "punyatoya sahoo",
+    "avatar": "/assets/ext/c777548b4894cb.bin"
+   },
+   "tags": [
+    {
+     "name": "First Dental Visit",
+     "slug": "first-dental-visit"
+    },
+    {
+     "name": "Pediatric Dentistry",
+     "slug": "pediatric-dentistry"
+    },
+    {
+     "name": "Baby Teeth Care",
+     "slug": "baby-teeth-care"
+    },
+    {
+     "name": "Children's Dental Health",
+     "slug": "children-s-dental-health"
+    },
+    {
+     "name": "Child Dentist Bangalore",
+     "slug": "child-dentist-bangalore"
+    },
+    {
+     "name": "Pediatric Dentist Bengaluru",
+     "slug": "pediatric-dentist-bengaluru"
+    }
+   ]
+  },
+  {
    "title": "10 Signs You Should Visit a Dentist Immediately: Don't Ignore These Dental Warning Signs",
    "url": "/blog/10-signs-you-should-visit-a-dentist-immediately-dont-ignore-these-dental-warning-signs",
    "cover": "/i/ds_pages/ctvfptxwbwhfkche.webp",
@@ -10,7 +48,7 @@
    "reading_time": "11",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
-    "avatar": "/dashboard/resource/dentist/1/avatar"
+    "avatar": "/assets/ext/c777548b4894cb.bin"
    },
    "tags": [
     {
@@ -64,7 +102,7 @@
    "reading_time": "9",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
-    "avatar": "/dashboard/resource/dentist/1/avatar"
+    "avatar": "/assets/ext/c777548b4894cb.bin"
    },
    "tags": []
   },
@@ -77,7 +115,7 @@
    "reading_time": "8",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
-    "avatar": "/dashboard/resource/dentist/1/avatar"
+    "avatar": "/assets/ext/c777548b4894cb.bin"
    },
    "tags": [
     {
@@ -99,7 +137,7 @@
    "reading_time": "8",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
-    "avatar": "/dashboard/resource/dentist/1/avatar"
+    "avatar": "/assets/ext/c777548b4894cb.bin"
    },
    "tags": []
   },
@@ -112,7 +150,7 @@
    "reading_time": "8",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
-    "avatar": "/dashboard/resource/dentist/1/avatar"
+    "avatar": "/assets/ext/c777548b4894cb.bin"
    },
    "tags": []
   },
@@ -125,7 +163,7 @@
    "reading_time": "8",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
-    "avatar": "/dashboard/resource/dentist/1/avatar"
+    "avatar": "/assets/ext/c777548b4894cb.bin"
    },
    "tags": []
   },
@@ -138,7 +176,7 @@
    "reading_time": "7",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
-    "avatar": "/dashboard/resource/dentist/1/avatar"
+    "avatar": "/assets/ext/c777548b4894cb.bin"
    },
    "tags": []
   },
@@ -151,7 +189,7 @@
    "reading_time": "8",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
-    "avatar": "/dashboard/resource/dentist/1/avatar"
+    "avatar": "/assets/ext/c777548b4894cb.bin"
    },
    "tags": []
   },
@@ -164,7 +202,7 @@
    "reading_time": "6",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
-    "avatar": "/dashboard/resource/dentist/1/avatar"
+    "avatar": "/assets/ext/c777548b4894cb.bin"
    },
    "tags": []
   },
@@ -177,7 +215,7 @@
    "reading_time": "7",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
-    "avatar": "/dashboard/resource/dentist/1/avatar"
+    "avatar": "/assets/ext/c777548b4894cb.bin"
    },
    "tags": []
   }
@@ -187,6 +225,44 @@
  "tag": null,
  "featured": [
   {
+   "title": "Why Your Child’s First Dental Visit Matters More Than You Think",
+   "url": "/blog/why-your-child-s-first-dental-visit-matters-more-than-you-think",
+   "cover": "/assets/blog/98ba0447c39ff5.jpg",
+   "excerpt": "Your baby's first tooth is more than a milestone—it's the beginning of their dental health journey. Discover why the first dental visit matters, when to schedule it, and how early preventive care can protect your child's smile for years to come.",
+   "published_date": "2026-12-13T16:05:44",
+   "reading_time": "9",
+   "author": {
+    "name": "punyatoya sahoo",
+    "avatar": "/assets/ext/c777548b4894cb.bin"
+   },
+   "tags": [
+    {
+     "name": "First Dental Visit",
+     "slug": "first-dental-visit"
+    },
+    {
+     "name": "Pediatric Dentistry",
+     "slug": "pediatric-dentistry"
+    },
+    {
+     "name": "Baby Teeth Care",
+     "slug": "baby-teeth-care"
+    },
+    {
+     "name": "Children's Dental Health",
+     "slug": "children-s-dental-health"
+    },
+    {
+     "name": "Child Dentist Bangalore",
+     "slug": "child-dentist-bangalore"
+    },
+    {
+     "name": "Pediatric Dentist Bengaluru",
+     "slug": "pediatric-dentist-bengaluru"
+    }
+   ]
+  },
+  {
    "title": "10 Signs You Should Visit a Dentist Immediately: Don't Ignore These Dental Warning Signs",
    "url": "/blog/10-signs-you-should-visit-a-dentist-immediately-dont-ignore-these-dental-warning-signs",
    "cover": "/i/ds_pages/ctvfptxwbwhfkche.webp",
@@ -195,7 +271,7 @@
    "reading_time": "11",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
-    "avatar": "/dashboard/resource/dentist/1/avatar"
+    "avatar": "/assets/ext/c777548b4894cb.bin"
    },
    "tags": [
     {
@@ -249,31 +325,9 @@
    "reading_time": "9",
    "author": {
     "name": "Dr. Punyatoya Sahoo",
-    "avatar": "/dashboard/resource/dentist/1/avatar"
+    "avatar": "/assets/ext/c777548b4894cb.bin"
    },
    "tags": []
-  },
-  {
-   "title": "Cavities in Kids: How to Prevent Tooth Decay & Protect Your Child's Smile",
-   "url": "/blog/cavities-in-kids-how-to-prevent-tooth-decay-protect-your-childs-smile",
-   "cover": "/dashboard/resource/clinic/logo",
-   "excerpt": "Ask any paediatric dentist what they see most often in children, and the answer is almost always the same: cavities....",
-   "published_date": "2026-11-09T09:50:00",
-   "reading_time": "8",
-   "author": {
-    "name": "Dr. Punyatoya Sahoo",
-    "avatar": "/dashboard/resource/dentist/1/avatar"
-   },
-   "tags": [
-    {
-     "name": "baby teeth care",
-     "slug": "baby-teeth-care"
-    },
-    {
-     "name": "child dentist Bangalore",
-     "slug": "child-dentist-bangalore"
-    }
-   ]
   }
  ]
 }
