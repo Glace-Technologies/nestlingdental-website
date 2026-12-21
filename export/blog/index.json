@@ -2,6 +2,56 @@
  "status": "OK",
  "posts": [
   {
+   "title": "Why Are Young Professionals in Bangalore Losing Teeth Early? 7 Hidden Dental Risks You Shouldn't Ignore",
+   "url": "/blog/why-are-young-professionals-in-bangalore-losing-teeth-early-7-hidden-dental-risk",
+   "cover": "/assets/blog/94a64e435a2c62.jpg",
+   "excerpt": "You're in your 20s or 30s, so why are your teeth and gums already showing signs of trouble? From work stress and teeth grinding to bleeding gums and hidden cavities, discover 7 dental risks young professionals in Bangalore should never ignore.",
+   "published_date": "2026-12-20T19:00:00",
+   "reading_time": "11",
+   "author": {
+    "name": "Punyatoya Sahoo",
+    "avatar": "/assets/ext/c777548b4894cb.bin"
+   },
+   "tags": [
+    {
+     "name": "Working Professionals Health",
+     "slug": "working-professionals-health"
+    },
+    {
+     "name": "Dental Clinic Bangalore",
+     "slug": "dental-clinic-bangalore"
+    },
+    {
+     "name": "Preventive Dentistry",
+     "slug": "preventive-dentistry"
+    },
+    {
+     "name": "Bruxism",
+     "slug": "bruxism"
+    },
+    {
+     "name": "Bleeding Gums",
+     "slug": "bleeding-gums"
+    },
+    {
+     "name": "Gum Disease",
+     "slug": "gum-disease"
+    },
+    {
+     "name": "Dental Health",
+     "slug": "dental-health"
+    },
+    {
+     "name": "Young Adult Dental Health",
+     "slug": "young-adult-dental-health"
+    },
+    {
+     "name": "Tooth Loss Prevention",
+     "slug": "tooth-loss-prevention"
+    }
+   ]
+  },
+  {
    "title": "Why Your Child’s First Dental Visit Matters More Than You Think",
    "url": "/blog/why-your-child-s-first-dental-visit-matters-more-than-you-think",
    "cover": "/assets/blog/594ce37706f155.jpg",
@@ -225,6 +275,56 @@
  "tag": null,
  "featured": [
   {
+   "title": "Why Are Young Professionals in Bangalore Losing Teeth Early? 7 Hidden Dental Risks You Shouldn't Ignore",
+   "url": "/blog/why-are-young-professionals-in-bangalore-losing-teeth-early-7-hidden-dental-risk",
+   "cover": "/assets/blog/94a64e435a2c62.jpg",
+   "excerpt": "You're in your 20s or 30s, so why are your teeth and gums already showing signs of trouble? From work stress and teeth grinding to bleeding gums and hidden cavities, discover 7 dental risks young professionals in Bangalore should never ignore.",
+   "published_date": "2026-12-20T19:00:00",
+   "reading_time": "11",
+   "author": {
+    "name": "Punyatoya Sahoo",
+    "avatar": "/assets/ext/c777548b4894cb.bin"
+   },
+   "tags": [
+    {
+     "name": "Working Professionals Health",
+     "slug": "working-professionals-health"
+    },
+    {
+     "name": "Dental Clinic Bangalore",
+     "slug": "dental-clinic-bangalore"
+    },
+    {
+     "name": "Preventive Dentistry",
+     "slug": "preventive-dentistry"
+    },
+    {
+     "name": "Bruxism",
+     "slug": "bruxism"
+    },
+    {
+     "name": "Bleeding Gums",
+     "slug": "bleeding-gums"
+    },
+    {
+     "name": "Gum Disease",
+     "slug": "gum-disease"
+    },
+    {
+     "name": "Dental Health",
+     "slug": "dental-health"
+    },
+    {
+     "name": "Young Adult Dental Health",
+     "slug": "young-adult-dental-health"
+    },
+    {
+     "name": "Tooth Loss Prevention",
+     "slug": "tooth-loss-prevention"
+    }
+   ]
+  },
+  {
    "title": "Why Your Child’s First Dental Visit Matters More Than You Think",
    "url": "/blog/why-your-child-s-first-dental-visit-matters-more-than-you-think",
    "cover": "/assets/blog/594ce37706f155.jpg",
@@ -315,19 +415,6 @@
      "slug": "toothache"
     }
    ]
-  },
-  {
-   "title": "Swollen & Bleeding Gums? Causes of Gum Infection & How to Treat It Fast",
-   "url": "/blog/swollen-bleeding-gums-causes-of-gum-infection-how-to-treat-it-fast",
-   "cover": "/dashboard/resource/clinic/logo",
-   "excerpt": "Many people brush off bleeding gums as a minor inconvenience or assume it means they are brushing too hard. In...",
-   "published_date": "2026-11-28T09:51:00",
-   "reading_time": "9",
-   "author": {
-    "name": "Dr. Punyatoya Sahoo",
-    "avatar": "/assets/ext/c777548b4894cb.bin"
-   },
-   "tags": []
   }
  ]
 }
