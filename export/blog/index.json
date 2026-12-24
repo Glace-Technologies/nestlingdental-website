@@ -366,7 +366,44 @@
     "name": "Dr. Punyatoya Sahoo",
     "avatar": "/assets/ext/c777548b4894cb.bin"
    },
-   "tags": []
+   "tags": [
+    {
+     "name": "Tooth Removal",
+     "slug": "tooth-removal"
+    },
+    {
+     "name": "Tooth Extraction",
+     "slug": "tooth-extraction"
+    },
+    {
+     "name": "Dental Extraction",
+     "slug": "dental-extraction"
+    },
+    {
+     "name": "Tooth Removal Procedure",
+     "slug": "tooth-removal-procedure"
+    },
+    {
+     "name": "Tooth Extraction Aftercare",
+     "slug": "tooth-extraction-aftercare"
+    },
+    {
+     "name": "Wisdom Tooth Removal",
+     "slug": "wisdom-tooth-removal"
+    },
+    {
+     "name": "Dental Surgery",
+     "slug": "dental-surgery"
+    },
+    {
+     "name": "Oral Surgery",
+     "slug": "oral-surgery"
+    },
+    {
+     "name": "Dentist in AECS Layout",
+     "slug": "dentist-in-aecs-layout"
+    }
+   ]
   },
   {
    "title": "Bad Breath (Halitosis): Causes, Treatments & Daily Tips for Fresh Breath",
