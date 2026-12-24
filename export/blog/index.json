@@ -316,7 +316,44 @@
     "name": "Dr. Punyatoya Sahoo",
     "avatar": "/assets/ext/c777548b4894cb.bin"
    },
-   "tags": []
+   "tags": [
+    {
+     "name": "Sensitive Teeth",
+     "slug": "sensitive-teeth"
+    },
+    {
+     "name": "Tooth Sensitivity",
+     "slug": "tooth-sensitivity"
+    },
+    {
+     "name": "Dentin Hypersensitivity",
+     "slug": "dentin-hypersensitivity"
+    },
+    {
+     "name": "Tooth Pain",
+     "slug": "tooth-pain"
+    },
+    {
+     "name": "Sensitive Teeth Treatment",
+     "slug": "sensitive-teeth-treatment"
+    },
+    {
+     "name": "Causes of Tooth Sensitivity",
+     "slug": "causes-of-tooth-sensitivity"
+    },
+    {
+     "name": "Enamel Erosion",
+     "slug": "enamel-erosion"
+    },
+    {
+     "name": "Gum Recession",
+     "slug": "gum-recession"
+    },
+    {
+     "name": "Dentist in AECS Layout",
+     "slug": "dentist-in-aecs-layout"
+    }
+   ]
   },
   {
    "title": "Everything About Tooth Removal: Procedure, Recovery & Aftercare Tips",
