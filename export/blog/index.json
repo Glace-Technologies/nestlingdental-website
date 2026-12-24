@@ -520,7 +520,44 @@
     "name": "Dr. Punyatoya Sahoo",
     "avatar": "/assets/ext/c777548b4894cb.bin"
    },
-   "tags": []
+   "tags": [
+    {
+     "name": "Molar Tooth Pain",
+     "slug": "molar-tooth-pain"
+    },
+    {
+     "name": "Back Tooth Pain",
+     "slug": "back-tooth-pain"
+    },
+    {
+     "name": "Tooth Pain",
+     "slug": "tooth-pain"
+    },
+    {
+     "name": "Toothache Treatment",
+     "slug": "toothache-treatment"
+    },
+    {
+     "name": "Dental Cavities",
+     "slug": "dental-cavities"
+    },
+    {
+     "name": "Pain While Chewing",
+     "slug": "pain-while-chewing"
+    },
+    {
+     "name": "Root Canal Treatment",
+     "slug": "root-canal-treatment"
+    },
+    {
+     "name": "Dentist in AECS Layout",
+     "slug": "dentist-in-aecs-layout"
+    },
+    {
+     "name": "Dental Infection",
+     "slug": "dental-infection"
+    }
+   ]
   },
   {
    "title": "Oral Health & Overall Health: The Connection Most People in Bangalore Are Missing",
