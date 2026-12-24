@@ -570,7 +570,44 @@
     "name": "Dr. Punyatoya Sahoo",
     "avatar": "/assets/ext/c777548b4894cb.bin"
    },
-   "tags": []
+   "tags": [
+    {
+     "name": "Oral-Systemic Health",
+     "slug": "oral-systemic-health"
+    },
+    {
+     "name": "Oral Health",
+     "slug": "oral-health"
+    },
+    {
+     "name": "Gum Disease",
+     "slug": "gum-disease"
+    },
+    {
+     "name": "Periodontal Health",
+     "slug": "periodontal-health"
+    },
+    {
+     "name": "General Health",
+     "slug": "general-health"
+    },
+    {
+     "name": "Diabetes and Oral Health",
+     "slug": "diabetes-and-oral-health"
+    },
+    {
+     "name": "Heart Health and Oral Health",
+     "slug": "heart-health-and-oral-health"
+    },
+    {
+     "name": "Dentist in AECS Layout",
+     "slug": "dentist-in-aecs-layout"
+    },
+    {
+     "name": "Healthy Gums",
+     "slug": "healthy-gums"
+    }
+   ]
   },
   {
    "title": "Teeth Whitening in AECS Layout, Bangalore: Everything You Need to Know Before Your First Appointment",
