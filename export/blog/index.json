@@ -416,7 +416,48 @@
     "name": "Dr. Punyatoya Sahoo",
     "avatar": "/assets/ext/c777548b4894cb.bin"
    },
-   "tags": []
+   "tags": [
+    {
+     "name": "Bad Breath",
+     "slug": "bad-breath"
+    },
+    {
+     "name": "Halitosis",
+     "slug": "halitosis"
+    },
+    {
+     "name": "Chronic Bad Breath",
+     "slug": "chronic-bad-breath"
+    },
+    {
+     "name": "Causes of Bad Breath",
+     "slug": "causes-of-bad-breath"
+    },
+    {
+     "name": "Oral Hygiene",
+     "slug": "oral-hygiene"
+    },
+    {
+     "name": "Bad Breath Treatment",
+     "slug": "bad-breath-treatment"
+    },
+    {
+     "name": "Dry Mouth",
+     "slug": "dry-mouth"
+    },
+    {
+     "name": "Gum Disease",
+     "slug": "gum-disease"
+    },
+    {
+     "name": "Dentist in AECS Layout",
+     "slug": "dentist-in-aecs-layout"
+    },
+    {
+     "name": "Dentist in Kundalahalli",
+     "slug": "dentist-in-kundalahalli"
+    }
+   ]
   },
   {
    "title": "Severe Wisdom Tooth Pain? Signs You Need Extraction & Effective Treatment Options",
