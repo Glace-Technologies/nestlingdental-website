@@ -470,7 +470,44 @@
     "name": "Dr. Punyatoya Sahoo",
     "avatar": "/assets/ext/c777548b4894cb.bin"
    },
-   "tags": []
+   "tags": [
+    {
+     "name": "Wisdom Tooth Pain",
+     "slug": "wisdom-tooth-pain"
+    },
+    {
+     "name": "Wisdom Tooth Removal",
+     "slug": "wisdom-tooth-removal"
+    },
+    {
+     "name": "Wisdom Tooth Extraction",
+     "slug": "wisdom-tooth-extraction"
+    },
+    {
+     "name": "Impacted Wisdom Tooth",
+     "slug": "impacted-wisdom-tooth"
+    },
+    {
+     "name": "Wisdom Teeth Problems",
+     "slug": "wisdom-teeth-problems"
+    },
+    {
+     "name": "Severe Toothache",
+     "slug": "severe-toothache"
+    },
+    {
+     "name": "Dental Clinic Kundalahalli",
+     "slug": "dental-clinic-kundalahalli"
+    },
+    {
+     "name": "Dentist in AECS Layout",
+     "slug": "dentist-in-aecs-layout"
+    },
+    {
+     "name": "Oral Surgery",
+     "slug": "oral-surgery"
+    }
+   ]
   },
   {
    "title": "Why Does My Molar Hurt? Hidden Causes, Treatment & Prevention Guide",
