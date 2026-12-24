@@ -208,7 +208,48 @@
     "name": "Dr. Punyatoya Sahoo",
     "avatar": "/assets/ext/c777548b4894cb.bin"
    },
-   "tags": []
+   "tags": [
+    {
+     "name": "Swollen Gums",
+     "slug": "swollen-gums"
+    },
+    {
+     "name": "Bleeding Gums",
+     "slug": "bleeding-gums"
+    },
+    {
+     "name": "Gum Infection",
+     "slug": "gum-infection"
+    },
+    {
+     "name": "Gum Disease",
+     "slug": "gum-disease"
+    },
+    {
+     "name": "Gingivitis",
+     "slug": "gingivitis"
+    },
+    {
+     "name": "Periodontitis",
+     "slug": "periodontitis"
+    },
+    {
+     "name": "Gum Inflammation",
+     "slug": "gum-inflammation"
+    },
+    {
+     "name": "Dentist in Kundalahalli",
+     "slug": "dentist-in-kundalahalli"
+    },
+    {
+     "name": "Dental Clinic Bangalore",
+     "slug": "dental-clinic-bangalore"
+    },
+    {
+     "name": "Bleeding While Brushing",
+     "slug": "bleeding-while-brushing"
+    }
+   ]
   },
   {
    "title": "Cavities in Kids: How to Prevent Tooth Decay & Protect Your Child's Smile",
